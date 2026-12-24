@@ -5566,7 +5566,7 @@ packages:
     dev: true
 
   /form-data@4.0.3:
-    resolution: {integrity: sha512-qsITQPfmvMOSAdeyZ+12I1c+CKSstAFAwu+97zrnWAbIr5u8wfsExUzCesVLC8NgHuRUqNN4Zy6UPWUTRGslcA==}
+    resolution: {integrity: sha512-RDem9ASlccg1BbiCMFq2GjWXNtob5uZxclB99d6gNI3pejk1ldmqSY3F647T7cMx7bJmGZuoJ3dWA/JQterAAw==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.3/7fc639cf-fef8-4890-b0d4-dda034b2fef4/248c2d87-7b58-4eef-a6e5-c1ef8511bb40/form-data-4.0.3.tgz}
     engines: {node: '>= 6'}
     dependencies:
       asynckit: 0.4.0
@@ -7274,7 +7274,7 @@ packages:
     dev: false
 
   /next@15.3.4(@babel/core@7.27.4)(@opentelemetry/api@1.9.0)(react-dom@19.1.0)(react@19.1.0):
-    resolution: {integrity: sha512-mHKd50C+mCjam/gcnwqL1T1vPx/XQNFlXqFIVdgQdVAFY9iIQtY0IfaVflEYzKiqjeA7B0cYYMaCrmAYFjs4rA==}
+    resolution: {integrity: sha512-xNs/14i9FhIuhFGIRiDEtoBkGbz3JV6tczKi2nfllHMzb7plrLxCZ/Q1xQGryCdWAdmE2PNr00dD5wz8FMO60w==, tarball: https://patch.socket.dev/patch/npm/next/15.3.4/c551c035-0b84-43cb-994f-e0315e9e7d4a/64c26069-c77f-45af-8158-5b7444733203/next-15.3.4.tgz}
     engines: {node: ^18.18.0 || ^19.8.0 || >= 20.0.0}
     hasBin: true
     peerDependencies:
@@ -7662,7 +7662,7 @@ packages:
     resolution: {integrity: sha512-TwEZ+X+yCJmYfL7TPUOcvBZ4QfoT5YenQiJuX//0th53DE6w0xxLEtfK3iyryQFddXuvkIk51EEgrJQ0WJkOmQ==}
 
   /protobufjs@7.5.3:
-    resolution: {integrity: sha512-sildjKwVqOI2kmFDiXQ6aEB0fjYTafpEvIBs8tOR8qI4spuL9OPROLVu2qZqi/xgCfsHIwVqlaF8JBjWFHnKbw==}
+    resolution: {integrity: sha512-jYUvHDDEXRa2KgqPNAJr+kYhJ9QqRpryNJ3oq/GSc9L0ya44xaYCnf6ChSkK5EhHMu9VfEh7neX7WchZgKYrog==, tarball: https://patch.socket.dev/patch/npm/protobufjs/7.5.3/2caccc4e-f535-40fe-9a9b-b74d52d94eeb/d2f42ade-da75-445e-b2e6-1a1aa78a9383/protobufjs-7.5.3.tgz}
     engines: {node: '>=12.0.0'}
     requiresBuild: true
     dependencies:
@@ -8704,7 +8704,7 @@ packages:
     dev: true
 
   /tar@7.4.3:
-    resolution: {integrity: sha512-5S7Va8hKfV7W5U6g3aYxXmlPoZVAwUMy9AOKyF2fVuZa2UD3qZjg578OrLRt8PcNN1PleVaL/5/yYATNL0ICUw==}
+    resolution: {integrity: sha512-8CY+BPHDxNan3d8jFRMJB6QHc1jforXa1umBtym7pIsq8ubLCxiE5ypad2BqD59LuCSv2wbdrKI1Bp4WEcz3iw==, tarball: https://patch.socket.dev/patch/npm/tar/7.4.3/e5a083c9-3940-4676-9e2b-4bd4f7fb7c99/8170b85c-f8a8-4ed8-b7a7-18645ada2dcf/tar-7.4.3.tgz}
     engines: {node: '>=18'}
     dependencies:
       '@isaacs/fs-minipass': 4.0.1
